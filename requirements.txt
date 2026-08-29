@@ -1,0 +1,13 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.35
+websockets==13.1
+python-multipart==0.0.9
+pydantic==2.9.2
+
+# Optional — only needed if/when real YOLO inference is wired into
+# app/cv_pipeline.py (see the "REAL CV INTEGRATION" notes in that file).
+# Left commented out so `pip install -r requirements.txt` stays fast
+# and dependency-light for the hackathon demo.
+# ultralytics==8.3.0
+# opencv-python==4.10.0.84
